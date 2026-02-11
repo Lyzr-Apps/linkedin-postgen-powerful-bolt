@@ -1,0 +1,59 @@
+{
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "agent_id": "698c2120f0549712e1216389",
+      "name": "LinkedIn Post Generator Agent",
+      "type": "content_generation",
+      "role": "LinkedIn Content Creation Specialist",
+      "description": "Generates engaging, platform-optimized LinkedIn posts based on user's topic, key points, and tone preferences. Creates multiple variations with appropriate hashtags and formatting.",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "capabilities": {
+        "image_output": false,
+        "voice_output": false,
+        "file_output": false,
+        "text_output": true
+      },
+      "tools": [],
+      "managed_agents": []
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": [],
+  "workflow_nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input (Topic, Key Points, Tone, Length)",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "linkedin_post_generator",
+      "type": "Agent",
+      "label": "LinkedIn Post Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698c2120f0549712e1216389"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Generated Post Variations",
+      "nodeCategory": "end"
+    }
+  ],
+  "workflow_edges": [
+    {
+      "source": "input_node",
+      "target": "linkedin_post_generator"
+    },
+    {
+      "source": "linkedin_post_generator",
+      "target": "output_node"
+    }
+  ],
+  "created_at": "2026-02-11T00:00:00Z",
+  "updated_at": "2026-02-11T00:00:00Z"
+}

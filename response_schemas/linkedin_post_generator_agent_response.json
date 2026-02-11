@@ -1,0 +1,99 @@
+{
+  "agent_name": "LinkedIn Post Generator Agent",
+  "agent_id": "698c2120f0549712e1216389",
+  "agent_purpose": "Generates 2-3 LinkedIn post variations based on topic, key points, tone, and length preferences",
+  "description": "Testing with conversational tone, short length post about productivity tips for remote workers",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "posts": [
+          {
+            "version": "number",
+            "content": "string",
+            "characterCount": "number",
+            "hashtags": [
+              "string"
+            ]
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample LinkedIn post variations on an unspecified topic using a professional tone and medium length.",
+      "data": {
+        "posts": [
+          {
+            "version": 1,
+            "content": "Unlocking professional growth means embracing both success and failure. Every challenge is an opportunity to learn, adapt, and grow stronger. Let\u2019s turn setbacks into stepping stones and build a future where resilience defines success. Are you ready to grow?",
+            "characterCount": 230,
+            "hashtags": [
+              "#ProfessionalGrowth",
+              "#Resilience",
+              "#CareerDevelopment"
+            ]
+          },
+          {
+            "version": 2,
+            "content": "In today\u2019s dynamic workplace, adaptability isn\u2019t just an advantage\u2014it\u2019s essential. Growth comes from being open to new ideas, learning from every experience, and sharing knowledge with one another. Let\u2019s commit to continuous learning and inspire those around us every day.",
+            "characterCount": 243,
+            "hashtags": [
+              "#GrowthMindset",
+              "#ContinuousLearning",
+              "#Leadership"
+            ]
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Post Generator Agent",
+      "timestamp": "2024-06-11T18:25:19Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample LinkedIn post variations on an unspecified topic using a professional tone and medium length.",
+      "data": {
+        "posts": [
+          {
+            "version": 1,
+            "content": "Unlocking professional growth means embracing both success and failure. Every challenge is an opportunity to learn, adapt, and grow stronger. Let\u2019s turn setbacks into stepping stones and build a future where resilience defines success. Are you ready to grow?",
+            "characterCount": 230,
+            "hashtags": [
+              "#ProfessionalGrowth",
+              "#Resilience",
+              "#CareerDevelopment"
+            ]
+          },
+          {
+            "version": 2,
+            "content": "In today\u2019s dynamic workplace, adaptability isn\u2019t just an advantage\u2014it\u2019s essential. Growth comes from being open to new ideas, learning from every experience, and sharing knowledge with one another. Let\u2019s commit to continuous learning and inspire those around us every day.",
+            "characterCount": 243,
+            "hashtags": [
+              "#GrowthMindset",
+              "#ContinuousLearning",
+              "#Leadership"
+            ]
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Post Generator Agent",
+      "timestamp": "2024-06-11T18:25:19Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T06:27:58.901265",
+  "test_message_used": "Hello, provide a sample response"
+}
